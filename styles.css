@@ -1,0 +1,66 @@
+.body{
+  background-color: rgb(254, 212, 81);
+  padding: 1rem;
+}
+   
+.avatar {
+  height:35vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  }
+
+
+.button_row {
+  height:18vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  }
+
+.image {
+  height:100%;
+  object-fit: contain;
+  }
+
+.image-button:hover {
+  transform: scale(1.1);
+}
+
+.image-button {
+  object-fit: contain;
+  height:70%;
+  border: 3px solid;
+  border-color: white;
+  cursor: pointer;
+  }
+
+  .button {
+    height: 100%;
+  }
+.twitter-image-button:hover + .twitter-point-1 {
+  display:none;
+}
+.twitter-image-button:hover ~ .twitter-point-2 {
+  display:block;
+}
+
+.instagram-image-button:hover + .instagram-point-1 {
+  display:none;
+}
+.instagram-image-button:hover ~ .instagram-point-2 {
+  display:block;
+}
+
+.bluesky-image-button:hover + .bluesky-point-1 {
+  display:none;
+}
+.bluesky-image-button:hover ~ .bluesky-point-2 {
+  display:block;
+}
+
+.bluesky-point-2, .instagram-point-2, .twitter-point-2, .avatar-2{
+  display: none;
+}
